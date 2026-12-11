@@ -118,7 +118,7 @@ The text of each release has a line `Summary EN:` and a line `Summary UK:`, a sh
 This list updates by itself. A small workflow in this repository rewrites it whenever a release is published, changed or hidden, and once a day. It shows the public releases, newest first, up to ten. Because only the newest version stays public, expect one entry. A hidden release does not appear here.
 
 <!-- releases:start -->
-- **v1.0.0** (2026-12-11): The first version of Live Helper for Mac and Windows, now in beta. Get short live answers in interviews and study sessions, attach screenshots to support tickets, and request a plan at a beta price. Thank you for testing early! [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.0.0)
+- **v1.0.1** (2026-12-11): A smaller, more secure build. Nothing changes in how you use the app. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.0.1)
 <!-- releases:end -->
 
 ## Help
