@@ -15,7 +15,7 @@ The app is built for more modes later.
 
 How a session goes: you open the window, choose to listen to the call or to your microphone, and press a hotkey when you need an answer. The answer streams in token by token. You read it and say it in your own words. The window is built to stay out of screen sharing and recordings while it stays visible to you. How well that works depends on the app that does the sharing, so test it with a practice call first.
 
-AI is included with a plan, so there is nothing to set up. Plans have a monthly allowance, and a small free plan may be on offer too. Spoken answers (the app reads an answer aloud) are an optional extra that comes with the top plan only. Plans and prices are on the website: [livehelper.app](https://livehelper.app).
+AI is included with a plan, so there is nothing to set up. Plans have a monthly allowance, and a small free plan may be on offer too. Spoken answers (the app reads an answer aloud) are an optional extra that comes with the top plan only. Plans and prices are on the website: [live-helper.app](https://live-helper.app).
 
 AI can be wrong. Treat the answers as a helper, check what matters, and follow the rules of the place where you use it. You are responsible for what you say.
 
@@ -36,7 +36,7 @@ Not sure which Mac you have?
 3. If it says Apple M1, M2, M3 or another Apple M, pick the Apple Silicon file (`mac-arm64`).
 4. If it says Intel, pick the Intel file (`mac-x64`).
 
-You can also download from the [website](https://livehelper.app/en/download). Get Live Helper only from this repository or from the website.
+You can also download from the [website](https://live-helper.app/en/download). Get Live Helper only from this repository or from the website.
 
 ## Install and open it
 
