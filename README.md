@@ -118,7 +118,7 @@ The text of each release has a line `Summary EN:` and a line `Summary UK:`, a sh
 This list updates by itself. A small workflow in this repository rewrites it whenever a release is published, changed or hidden, and once a day. It shows the public releases, newest first, up to ten. Because only the newest version stays public, expect one entry. A hidden release does not appear here.
 
 <!-- releases:start -->
-- **v1.0.2** (2026-12-11): Another security hardening pass. Nothing changes in how you use the app. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.0.2)
+- **v1.0.3** (2026-12-12): A new setting lets you hide the assist window from screen sharing. The app is also harder to take apart. Nothing else changes in how you use it. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.0.3)
 <!-- releases:end -->
 
 ## Help
