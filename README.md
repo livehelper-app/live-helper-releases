@@ -118,7 +118,7 @@ The text of each release has a line `Summary EN:` and a line `Summary UK:`, a sh
 This list updates by itself. A small workflow in this repository rewrites it whenever a release is published, changed or hidden, and once a day. It shows the public releases, newest first, up to ten. Because only the newest version stays public, expect one entry. A hidden release does not appear here.
 
 <!-- releases:start -->
-- **v1.0.5** (2026-12-13): A slow connection no longer ends a live session, screenshot and shortcut problems are explained in your language, and screen readers announce an answer once when it is ready. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.0.5)
+No release is public yet. Check back soon.
 <!-- releases:end -->
 
 ## Help
