@@ -123,8 +123,8 @@ This list updates by itself. A small workflow in this repository rewrites it whe
 
 ## Help
 
-For help, go to the website: [livehelper.app](https://livehelper.app). The Support page inside the app is there too.
+For help, go to the website: [live-helper.app](https://live-helper.app). The Support page inside the app is there too.
 
 ## License and safety
 
-This repository has no license file, and it holds no source code. The downloads are the Live Helper app, and the Terms of Service and the Privacy Policy are on the [website](https://livehelper.app). Because the app is not code signed yet, download it only from this repository or from the website, and never from a link someone sent you.
+This repository has no license file, and it holds no source code. The downloads are the Live Helper app, and the Terms of Service and the Privacy Policy are on the [website](https://live-helper.app). Because the app is not code signed yet, download it only from this repository or from the website, and never from a link someone sent you.
