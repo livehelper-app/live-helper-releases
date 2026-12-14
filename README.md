@@ -118,7 +118,7 @@ The text of each release has a line `Summary EN:` and a line `Summary UK:`, a sh
 This list updates by itself. A small workflow in this repository rewrites it whenever a release is published, changed or hidden, and once a day. It shows the public releases, newest first, up to ten. Because only the newest version stays public, expect one entry. A hidden release does not appear here.
 
 <!-- releases:start -->
-- **v1.1.0** (2026-12-13): Live Helper now sells packs instead of monthly plans. A pack is paid once and gives you days of answers, live help and spoken answers. It never renews, a new pack adds to what you have left, and Account shows what is left and the one date it ends. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.1.0)
+- **v1.1.1** (2026-12-14): Spoken answers are now part of packs. On the free plan the setting stays visible but locked, right under automatic answers, with a button to add a pack. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.1.1)
 <!-- releases:end -->
 
 ## Help
