@@ -118,7 +118,7 @@ The text of each release has a line `Summary EN:` and a line `Summary UK:`, a sh
 This list updates by itself. A small workflow in this repository rewrites it whenever a release is published, changed or hidden, and once a day. It shows the public releases, newest first, up to ten. Because only the newest version stays public, expect one entry. A hidden release does not appear here.
 
 <!-- releases:start -->
-- **v1.1.2** (2026-12-14): A smaller, cleaner download. Nothing changes in how the app works. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.1.2)
+- **v1.1.3** (2026-12-14): Pack prices and the beta discount now follow what we set on our side, so offers can change without updating the app. [Release page](https://github.com/livehelper-app/live-helper-releases/releases/tag/v1.1.3)
 <!-- releases:end -->
 
 ## Help
